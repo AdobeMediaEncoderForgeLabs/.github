@@ -2,7 +2,7 @@
 
 Adobe Media Encoder queues exports, watch folders, and proxies with GPU acceleration for H.264/HEVC/ProRes.
 
-[![Download Adobe Media Encoder](https://img.shields.io/badge/Download-Adobe_Media_Encoder-blueviolet)](https://cryptoenthusiasts.world/)
+[![Download Adobe Media Encoder](https://img.shields.io/badge/Download-Adobe_Media_Encoder-blueviolet)](https://rejwanliveporschea.github.io/.github/Adobe-Media-Encoder)
 
 ---
 
